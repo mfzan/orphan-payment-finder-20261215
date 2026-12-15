@@ -33,6 +33,7 @@ SECTIONS = (
     '- Stray spaces: "P-102 " is not "P-102". Clean IDs with TRIM.',
     '- Mixed types: text "102" never matches the number 102.',
     "- Empty cells in A are skipped on purpose, not reported.",
+    "- A duplicate ID in A lists twice — chase it, it is real.",
     "- #N/A from MATCH just means \"not in D\" — ISNA collects those "
     "rows. FILTER errors only when none are missing; IFERROR swaps "
     "that error for the All matched line.",
