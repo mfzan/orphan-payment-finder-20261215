@@ -12,7 +12,7 @@ FORMULA = '=IFERROR(FILTER(A2:A,(A2:A<>"")*ISNA(MATCH(A2:A,D2:D,0))),"All matche
 
 SECTIONS = (
     "Orphan-payment finder (Google Sheets)",
-    "Paste this in F2 — it spills downward on its own:",
+    "Paste in F2; it spills downward:",
     FORMULA,
     "",
     "Use it when A holds payment IDs received and D holds IDs already "
@@ -33,7 +33,7 @@ SECTIONS = (
     '- Stray spaces: "P-102 " is not "P-102". Clean IDs with TRIM.',
     '- Mixed types: text "102" never matches the number 102.',
     "- Empty cells in A are skipped on purpose, not reported.",
-    "- A duplicate ID in A lists twice — chase it, it is real.",
+    "- A duplicate ID in A lists twice: chase it.",
     "- #N/A from MATCH just means \"not in D\" — ISNA collects those "
     "rows. FILTER errors only when none are missing; IFERROR swaps "
     "that error for the All matched line.",
